@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "BrokeClaude"
+version = "0.1.0"
+description = "Intelligent model router for Claude API — picks Haiku, Sonnet, or Opus based on task complexity to save tokens and cost."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "Srijan"},
+]
+keywords = ["claude", "anthropic", "llm", "router", "cost-optimization"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = [
+    "anthropic>=0.39.0",
+    "tiktoken>=0.7.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "pytest-asyncio>=0.23"]
+
+[project.urls]
+Homepage = "https://github.com/SrijanAI/BrokeClaude"
+Repository = "https://github.com/SrijanAI/BrokeClaude"
+Issues = "https://github.com/SrijanAI/BrokeClaude/issues"
+
+[tool.setuptools.packages.find]
+include = ["claude_router*"]
